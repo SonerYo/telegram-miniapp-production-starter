@@ -162,6 +162,10 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before a large change. Security reports 
 
 v0.1.0 intentionally omits payments, queues, Redis, analytics SaaS, and product business logic. See [ROADMAP.md](ROADMAP.md) for considered extensions without promised dates.
 
+## Author
+
+Built and maintained by [Soner](https://github.com/SonerYo). Portfolio: https://portfoliobysoner.pages.dev/
+
 ## License
 
 [MIT](LICENSE). The original project mark and UI are included under the same repository license.
