@@ -164,7 +164,7 @@ v0.1.0 intentionally omits payments, queues, Redis, analytics SaaS, and product 
 
 ## Author
 
-Built and maintained by [Soner](https://github.com/SonerYo). Portfolio: https://portfoliobysoner.pages.dev/
+Built and maintained by [Soner](https://github.com/SonerYo). Portfolio: <https://portfoliobysoner.pages.dev/>
 
 ## License
 
